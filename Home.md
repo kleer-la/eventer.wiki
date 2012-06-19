@@ -30,9 +30,24 @@ En el caso de no tener instalada esta versión de Ruby, hacerlo a través del co
 
 Crear un gemset específico en rvm:
 
-`$ rvm use 1.9.3
-$ rvm gemset create keventer
-$ rvm gemset use keventer`
+`$ rvm use 1.9.3`
+
+`$ rvm gemset create keventer`
+
+`$ rvm gemset use keventer`
+
+(Linuxeros: si les aparece el problema "rvm is not a function", agreguen estas líneas abajo de todo su ~/.bashrc
+
+`if test -f ~/.rvm/scripts/rvm; then`
+
+`[ "$(type -t rvm)" = "function" ] || source ~/.rvm/scripts/rvm`
+
+`fi`
+
+
+
+y reabrir la terminal o recargar el script con este comando:
+source ~/.bashrc)
 
 y luego:
 
