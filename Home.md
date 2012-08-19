@@ -36,7 +36,11 @@ Crear un gemset específico en rvm:
 
 `$ rvm gemset use keventer`
 
-(Linuxeros: si les aparece el problema "rvm is not a function", agreguen estas líneas abajo de todo su ~/.bashrc
+Linuxeros: si les aparece el problema "rvm is not a function" tienen dos opciones:
+
+a) Sigan estas instrucciones: https://rvm.io/integration/gnome-terminal/
+
+b) Agreguen estas líneas abajo de todo su ~/.bashrc
 
 `if test -f ~/.rvm/scripts/rvm; then`
 
